@@ -1,0 +1,230 @@
+{
+  "url": "http://127.0.0.1:8765/index.html",
+  "tag": "local",
+  "passed": 44,
+  "total": 44,
+  "errors": [],
+  "results": [
+    {
+      "test": "타이틀 화면 표시 (NEON TOWER)",
+      "pass": true,
+      "detail": "phase=title logo='NEON\\nTOWER'"
+    },
+    {
+      "test": "타이틀 best record 표시",
+      "pass": true,
+      "detail": "BEST WAVE —\nBEST SCORE —"
+    },
+    {
+      "test": "빌드 태그 표시 (2026-12-20a)",
+      "pass": true,
+      "detail": "BUILD 2026-12-20a"
+    },
+    {
+      "test": "version.json 로드·build 일치",
+      "pass": true,
+      "detail": "{'name': 'neon-tower', 'title': 'NEON TOWER · 네온 타워 디펜스', 'version': '1.0.0', 'build': '2026-12-20a', 'released': '2026-12-20'}"
+    },
+    {
+      "test": "가로 스크롤 없음(390px)",
+      "pass": true,
+      "detail": "390"
+    },
+    {
+      "test": "게임 시작 → prep, 골드 220·코어 20",
+      "pass": true,
+      "detail": "phase=prep gold=220 lives=20"
+    },
+    {
+      "test": "웨이브 버튼: WAVE 1 시작 + 즉시 호출 보너스 표시",
+      "pass": true,
+      "detail": "▶ WAVE 1 시작 · 즉시 호출 +15◆"
+    },
+    {
+      "test": "WAVE 1 즉시 호출 → wave 1 + 보너스 +15 골드",
+      "pass": true,
+      "detail": "gold 220→235 wave=1"
+    },
+    {
+      "test": "적 스폰·네온 경로 이동",
+      "pass": true,
+      "detail": "dist 9.3 → 49.5"
+    },
+    {
+      "test": "WAVE 1 진행 중 버튼 비활성·남은 적 표시",
+      "pass": true,
+      "detail": "WAVE 1 진행 중 · 남은 적 5"
+    },
+    {
+      "test": "타워 카드 선택 → 설치 모드(placeType=pulse)",
+      "pass": true,
+      "detail": "pulse"
+    },
+    {
+      "test": "경로 타일 탭 → 설치 거부(타워 수 유지·골드 유지)",
+      "pass": true,
+      "detail": "towers=0 gold=235"
+    },
+    {
+      "test": "빛나는 타일 탭 → PULSE Lv.1 설치 (골드 -60)",
+      "pass": true,
+      "detail": "towers=[{'id': 4, 'type': 'pulse', 'lvl': 1, 'col': 7, 'row': 2, 'x': 365.625, 'y': 125, 'invested': 60, 'kills': 0, 'dmg': 0}] gold=175"
+    },
+    {
+      "test": "FROST Lv.1 설치 (골드 -80) → 타워 2종",
+      "pass": true,
+      "detail": "towers=[('pulse', 1), ('frost', 1)] gold=95"
+    },
+    {
+      "test": "배속 토글 1x→2x",
+      "pass": true,
+      "detail": "speed=2 label=2x"
+    },
+    {
+      "test": "전투 스크린샷 시점: 적 2+·발사체/빔/링·데미지 표시",
+      "pass": true,
+      "detail": "enemies=4 projs=0 beams=0 rings=1 floats=4"
+    },
+    {
+      "test": "적 처치 → 킬/점수/골드 증가",
+      "pass": true,
+      "detail": "kills=1 score=10 gold=101"
+    },
+    {
+      "test": "WAVE 1 클리어 → 골드(+30)·점수(+100·처치분) 증가, prep 전환",
+      "pass": true,
+      "detail": "gold=155 score=150 bestWave=1 prepTimer=6"
+    },
+    {
+      "test": "다음 웨이브 버튼 표시(보너스 카운트다운)",
+      "pass": true,
+      "detail": "▶ WAVE 2 시작 · 즉시 호출 +15◆"
+    },
+    {
+      "test": "WAVE 2 즉시 호출 → 보너스 골드 지급",
+      "pass": true,
+      "detail": "delta=15 expected≈15 prepTimer=5.97"
+    },
+    {
+      "test": "설치된 타워 탭 → 선택(사거리 원·업그레이드/판매 패널)",
+      "pass": true,
+      "detail": "sel=4 panel=True stats=DMG 9 · RNG 96 · 3.4/s"
+    },
+    {
+      "test": "PULSE 업그레이드 Lv.1→Lv.2 (골드 -65, 스탯 강화)",
+      "pass": true,
+      "detail": "lv=2 gold 170→105 stats=DMG 15 · RNG 104 · 4.2/s btn='⬆ 업그레이드 ◆65'"
+    },
+    {
+      "test": "Lv.2 패널: 다음 업그레이드 ◆115 / 판매가 갱신",
+      "pass": true,
+      "detail": "up='⬆ 업그레이드 ◆115' sell=75"
+    },
+    {
+      "test": "FROST 판매 → 환불 +48(60%)·타워 제거",
+      "pass": true,
+      "detail": "towers=1 gold 105→153"
+    },
+    {
+      "test": "FROST 재설치(골드 -80)",
+      "pass": true,
+      "detail": "['pulse', 'frost']"
+    },
+    {
+      "test": "빙결 EMP 발동 → 전체 빙결·쿨다운 34s·피해",
+      "pass": true,
+      "detail": "cd=33.73 frozen 0→6 hp 402→102"
+    },
+    {
+      "test": "EMP 쿨다운 오버레이 표시",
+      "pass": true,
+      "detail": "34s"
+    },
+    {
+      "test": "EMP 쿨다운 중 재발동 차단",
+      "pass": true,
+      "detail": "33.17"
+    },
+    {
+      "test": "메테오 버튼 → 조준 모드 진입",
+      "pass": true,
+      "detail": "meteor"
+    },
+    {
+      "test": "메테오 목표 지점 탭 → 낙하 예고·쿨다운 24s",
+      "pass": true,
+      "detail": "cd=23.73 strikes=2"
+    },
+    {
+      "test": "메테오 3연타 폭발 완료 → 적 피해/처치",
+      "pass": true,
+      "detail": "strikes=0 hp 102→17 kills 12→13"
+    },
+    {
+      "test": "팔레트 전환 → 에메랄드",
+      "pass": true,
+      "detail": "palette=emerald accent=#3dffb0 name=에메랄드"
+    },
+    {
+      "test": "팔레트 전환 → 크림슨",
+      "pass": true,
+      "detail": "palette=crimson accent=#ff5d73 name=크림슨"
+    },
+    {
+      "test": "팔레트 전환 → 사이버 복귀",
+      "pass": true,
+      "detail": "palette=cyber accent=#38f6ff"
+    },
+    {
+      "test": "음소거 토글 → muted=true·localStorage 저장",
+      "pass": true,
+      "detail": "{'bestWave': 1, 'bestScore': 150, 'palette': 'cyber', 'muted': True}"
+    },
+    {
+      "test": "음소거 해제",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "일시정지 → 시뮬레이션 정지·오버레이",
+      "pass": true,
+      "detail": "paused=True dt=0.000"
+    },
+    {
+      "test": "재개 → 시뮬레이션 진행",
+      "pass": true,
+      "detail": "t 22.60→23.30"
+    },
+    {
+      "test": "전투 중 rAF 프레임 레이트 (헤드리스)",
+      "pass": true,
+      "detail": "60.4 fps"
+    },
+    {
+      "test": "WAVE 2 진행·클리어(누적 2웨이브)",
+      "pass": true,
+      "detail": "wavesCleared=2 phase=prep wave=2 kills=14 score=446 lives=20"
+    },
+    {
+      "test": "새로고침 후 최고 기록 유지 (localStorage)",
+      "pass": true,
+      "detail": "bestWave=2 bestScore=446 (이전 2/446)"
+    },
+    {
+      "test": "타이틀에 BEST 기록 표시",
+      "pass": true,
+      "detail": "BEST WAVE WAVE 2\nBEST SCORE 446"
+    },
+    {
+      "test": "팔레트 선택 localStorage 유지",
+      "pass": true,
+      "detail": "palette=emerald"
+    },
+    {
+      "test": "콘솔/페이지/네트워크 에러 0건",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "time": "2026-12-20 02:32:31"
+}
